@@ -1,0 +1,165 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <meta name="theme-color" content="#090909">
+  <meta name="description" content="Oitavo Olhar Produtora Audiovisual. Estratégia, direção e produção de filmes, campanhas, eventos e fotografia comercial.">
+  <title>Oitavo Olhar | Produtora Audiovisual</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=DM+Sans:wght@400;500;600;700&family=Playfair+Display:wght@400;500;600&display=swap" rel="stylesheet">
+  <style>
+    :root{--bg:#090909;--panel:#11110f;--paper:#e9e5dc;--muted:#a6a198;--gold:#c6a56a;--line:rgba(198,165,106,.27);--max:1240px}
+    *{box-sizing:border-box}html{scroll-behavior:smooth}body{margin:0;background:var(--bg);color:var(--paper);font-family:"DM Sans",sans-serif;line-height:1.6}a{color:inherit;text-decoration:none}button{font:inherit}
+    .wrap{width:min(var(--max),calc(100% - 48px));margin:auto}.eyebrow{font-size:.68rem;letter-spacing:.24em;text-transform:uppercase;color:var(--gold);font-weight:600}.serif{font-family:"Playfair Display",serif;font-weight:400}.gold{color:var(--gold)}
+    header{position:fixed;z-index:20;inset:0 0 auto;background:linear-gradient(180deg,rgba(0,0,0,.82),transparent);transition:.3s}header.scrolled{background:rgba(9,9,9,.94);backdrop-filter:blur(14px);border-bottom:1px solid rgba(255,255,255,.07)}
+    nav{height:88px;display:flex;align-items:center;justify-content:space-between}.brand{display:flex;align-items:center;gap:12px}.brand-mark{width:39px;height:39px;border:1px solid var(--gold);border-radius:50%;display:grid;place-items:center;color:var(--gold);font-family:"Playfair Display",serif;font-size:1.25rem}.brand-name{font-size:.7rem;letter-spacing:.2em;line-height:1.4;font-weight:600}.brand-name span{display:block;font-size:.53rem;color:var(--muted);letter-spacing:.22em;font-weight:400}.navlinks{display:flex;gap:30px;align-items:center;font-size:.75rem;color:#d3cec4}.navlinks a{transition:color .2s}.navlinks a:hover{color:var(--gold)}.nav-cta{border:1px solid var(--line);padding:11px 17px;color:var(--gold);letter-spacing:.08em;text-transform:uppercase;font-size:.65rem}.menu{display:none;background:none;border:0;color:var(--paper);font-size:1.5rem}
+    .hero{min-height:790px;height:100svh;max-height:1000px;position:relative;display:flex;align-items:center;overflow:hidden;background:#10100f}
+    .hero-bg{position:absolute;inset:0;background:linear-gradient(90deg,rgba(5,5,5,.93) 0%,rgba(5,5,5,.65) 48%,rgba(5,5,5,.2) 100%),linear-gradient(0deg,#090909 0%,transparent 34%),url('https://images.unsplash.com/photo-1485846234645-a62644f84728?auto=format&fit=crop&w=2200&q=85') center/cover;filter:saturate(.55)}
+    .hero:after{content:"";position:absolute;inset:0;pointer-events:none;background:radial-gradient(ellipse at 70% 45%,transparent 0%,rgba(0,0,0,.28) 72%)}
+    .hero-content{position:relative;z-index:1;padding-top:75px;max-width:800px}.hero h1{font-size:clamp(3.3rem,8vw,7.6rem);line-height:.99;letter-spacing:-.055em;margin:25px 0 28px;font-weight:400}.hero h1 em{font-style:normal;color:var(--gold)}.hero-copy{max-width:510px;color:#c2bdb4;font-size:1rem}.actions{display:flex;gap:14px;flex-wrap:wrap;margin-top:36px}.btn{display:inline-flex;align-items:center;justify-content:center;padding:15px 22px;border:1px solid var(--gold);font-size:.68rem;text-transform:uppercase;letter-spacing:.14em;transition:.25s}.btn.primary{background:var(--gold);color:#111}.btn:hover{transform:translateY(-3px);background:#ddc18e;color:#111}.btn.ghost{color:var(--paper);border-color:rgba(255,255,255,.3)}.hero-note{position:absolute;z-index:2;right:4%;bottom:11%;writing-mode:vertical-rl;color:#c7bda9;font-size:.6rem;letter-spacing:.25em;text-transform:uppercase}
+    section{padding:120px 0}.section-head{display:flex;justify-content:space-between;gap:40px;align-items:end;margin-bottom:54px}.section-head h2{font-size:clamp(2.5rem,5vw,4.7rem);line-height:1.04;margin:15px 0 0;letter-spacing:-.04em}.section-head p{max-width:370px;color:var(--muted);font-size:.9rem;margin:0}
+    .manifesto{background:#e8e3d9;color:#171613;padding:105px 0}.manifesto .eyebrow{color:#8b6b38}.manifesto blockquote{font-family:"Playfair Display",serif;font-size:clamp(2.5rem,6vw,5.8rem);line-height:1.08;letter-spacing:-.04em;margin:25px 0 0;max-width:1000px}.manifesto blockquote span{color:#987846;font-style:italic}
+    .about-grid{display:grid;grid-template-columns:1fr 1fr;gap:9%;align-items:center}.about-image{min-height:560px;position:relative;background:linear-gradient(0deg,rgba(0,0,0,.18),rgba(0,0,0,.05)),url('https://images.unsplash.com/photo-1492619375914-88005aa9e8fb?auto=format&fit=crop&w=1200&q=85') center/cover}.about-image:after{content:"DIREÇÃO • IMAGEM • NARRATIVA";position:absolute;bottom:24px;left:24px;font-size:.6rem;letter-spacing:.2em;color:#fff}.about-copy h2{font-size:clamp(2.6rem,5vw,4.8rem);line-height:1.05;margin:17px 0 25px}.about-copy p{color:var(--muted);font-size:.96rem}.about-sign{margin-top:35px;color:var(--gold);font-family:"Playfair Display",serif;font-size:1.35rem}
+    .work{background:#0e0e0d}.work-grid{display:grid;grid-template-columns:1.2fr .8fr;gap:20px}.work-card{position:relative;min-height:390px;overflow:hidden;background:#222}.work-card.tall{grid-row:span 2;min-height:800px}.work-card img{width:100%;height:100%;object-fit:cover;position:absolute;inset:0;filter:grayscale(35%);transition:transform .7s,filter .5s}.work-card:hover img{transform:scale(1.045);filter:grayscale(0)}.work-card:after{content:"";position:absolute;inset:30% 0 0;background:linear-gradient(transparent,rgba(0,0,0,.86))}.work-info{position:absolute;z-index:1;bottom:28px;left:30px;right:25px}.work-info small{color:var(--gold);text-transform:uppercase;letter-spacing:.18em;font-size:.62rem}.work-info h3{font:400 2rem "Playfair Display",serif;margin:6px 0}.work-info p{margin:0;color:#c4bfb6;font-size:.8rem}.work-hint{color:var(--muted);font-size:.72rem;margin-top:24px}
+    .services-grid{display:grid;grid-template-columns:repeat(5,1fr);border-top:1px solid var(--line);border-bottom:1px solid var(--line)}.service{padding:28px 20px 32px 0;border-right:1px solid var(--line);min-height:220px}.service:not(:first-child){padding-left:20px}.service:last-child{border:0}.service-num{font-size:.65rem;color:var(--gold);letter-spacing:.15em}.service h3{font:400 1.35rem "Playfair Display",serif;margin:30px 0 10px}.service p{font-size:.78rem;color:var(--muted);margin:0}
+    .process{background:#11110f}.process-grid{display:grid;grid-template-columns:repeat(4,1fr);gap:30px}.step{border-top:1px solid var(--line);padding-top:22px}.step b{color:var(--gold);font-size:.68rem;letter-spacing:.16em}.step h3{font:400 1.65rem "Playfair Display",serif;margin:18px 0 8px}.step p{font-size:.82rem;color:var(--muted);margin:0}
+    .closing{padding:130px 0;text-align:center;background:linear-gradient(rgba(0,0,0,.78),rgba(0,0,0,.9)),url('https://images.unsplash.com/photo-1478720568477-152d9b164e26?auto=format&fit=crop&w=2000&q=85') center/cover}.closing h2{font-size:clamp(3rem,7vw,6.5rem);line-height:1.02;margin:18px auto 22px;max-width:900px}.closing p{color:#c3bdb3;max-width:500px;margin:0 auto}.closing .actions{justify-content:center}
+    footer{padding:34px 0;border-top:1px solid rgba(255,255,255,.1)}.footer-row{display:flex;justify-content:space-between;gap:25px;align-items:center}.footer-copy{color:var(--muted);font-size:.68rem}.footer-links{display:flex;gap:20px;color:var(--muted);font-size:.72rem}.footer-links a:hover{color:var(--gold)}
+    .reveal{opacity:0;transform:translateY(22px);transition:opacity .8s,transform .8s}.reveal.visible{opacity:1;transform:none}
+    @media(max-width:850px){.navlinks{display:none;position:absolute;top:78px;left:24px;right:24px;padding:22px;background:#111;border:1px solid var(--line);flex-direction:column;align-items:flex-start}.navlinks.open{display:flex}.menu{display:block}.hero{min-height:720px}.hero-bg{background-position:60% center}.hero-note{display:none}.section-head{display:block}.section-head p{margin-top:20px}.about-grid{grid-template-columns:1fr;gap:45px}.about-image{min-height:430px}.services-grid{grid-template-columns:repeat(2,1fr)}.service{border-bottom:1px solid var(--line);min-height:190px}.service:nth-child(2n){border-right:0;padding-left:20px}.service:last-child{border-bottom:0}.process-grid{grid-template-columns:repeat(2,1fr)}}
+    @media(max-width:560px){.wrap{width:min(var(--max),calc(100% - 36px))}nav{height:76px}.brand-name{font-size:.62rem}.hero{min-height:690px}.hero h1{font-size:3.5rem}.hero-copy{font-size:.9rem}.hero-bg{background-position:58% center}.actions{flex-direction:column;align-items:stretch}.btn{width:100%}section{padding:82px 0}.manifesto{padding:78px 0}.work-grid{grid-template-columns:1fr}.work-card,.work-card.tall{min-height:390px;grid-row:auto}.services-grid{grid-template-columns:1fr 1fr}.service{padding:22px 12px 25px 0}.service:not(:first-child){padding-left:12px}.service h3{font-size:1.15rem;margin-top:22px}.process-grid{gap:28px 18px}.step h3{font-size:1.35rem}.closing{padding:90px 0}.footer-row{align-items:flex-start;flex-direction:column}.footer-links{flex-wrap:wrap}}
+  </style>
+</head>
+<body>
+<header id="header">
+  <nav class="wrap">
+    <a class="brand" href="#inicio" aria-label="Oitavo Olhar início">
+      <span class="brand-mark">8</span><span class="brand-name">OITAVO OLHAR<span>PRODUTORA AUDIOVISUAL</span></span>
+    </a>
+    <div class="navlinks" id="navlinks">
+      <a href="#sobre">A produtora</a><a href="#trabalhos">Trabalhos</a><a href="#servicos">Serviços</a><a href="#processo">Nosso olhar</a>
+      <a class="nav-cta" href="https://wa.me/5537991761998" target="_blank" rel="noopener">Vamos conversar ↗</a>
+    </div>
+    <button class="menu" id="menu" aria-label="Abrir menu">☰</button>
+  </nav>
+</header>
+
+<main>
+  <section class="hero" id="inicio">
+    <div class="hero-bg"></div>
+    <div class="wrap hero-content reveal">
+      <div class="eyebrow">Estratégia • Direção • Audiovisual</div>
+      <h1>Não basta<br>ser visto.<br><em>É preciso</em><br>ser lembrado.</h1>
+      <p class="hero-copy">Criamos narrativas visuais que transformam ideias em percepção de valor. Porque uma boa imagem chama atenção. Uma história bem construída permanece.</p>
+      <div class="actions"><a class="btn primary" href="#trabalhos">Explore nosso trabalho&nbsp; ↘</a><a class="btn ghost" href="https://wa.me/5537991761998" target="_blank" rel="noopener">Converse com a produtora&nbsp; ↗</a></div>
+    </div>
+    <div class="hero-note">O olhar muda tudo · Itaúna / MG</div>
+  </section>
+
+  <section class="manifesto">
+    <div class="wrap reveal">
+      <div class="eyebrow">Uma questão de perspectiva</div>
+      <blockquote>Toda marca é vista.<br><span>Poucas são lembradas.</span></blockquote>
+    </div>
+  </section>
+
+  <section id="sobre">
+    <div class="wrap about-grid">
+      <div class="about-image reveal" role="img" aria-label="Bastidores de uma produção audiovisual"></div>
+      <div class="about-copy reveal">
+        <div class="eyebrow">O que nos move</div>
+        <h2 class="serif">Imagem é linguagem.<br><span class="gold">Narrativa é estratégia.</span></h2>
+        <p>A Oitavo Olhar é uma produtora audiovisual que une pensamento estratégico, direção criativa e execução técnica para construir imagens com intenção.</p>
+        <p>Antes da câmera, existe uma pergunta: o que precisa ser percebido? A partir dela, desenhamos conceitos, roteiros e experiências visuais alinhadas ao propósito de cada projeto.</p>
+        <p>Do primeiro enquadramento à entrega final, cada escolha tem um motivo. Não produzimos por produzir. Criamos para comunicar, posicionar e permanecer.</p>
+        <div class="about-sign">Oitavo Olhar <span class="gold">✳</span></div>
+      </div>
+    </div>
+  </section>
+
+  <section class="work" id="trabalhos">
+    <div class="wrap">
+      <div class="section-head reveal">
+        <div><div class="eyebrow">Seleção de projetos</div><h2 class="serif">Trabalhos que<br><span class="gold">falam por si.</span></h2></div>
+        <p>Cada projeto nasce de um contexto diferente. O que permanece é o compromisso com uma imagem que tenha intenção, identidade e força.</p>
+      </div>
+      <div class="work-grid">
+        <article class="work-card tall reveal">
+          <img src="https://images.unsplash.com/photo-1536240478700-b869070f9279?auto=format&fit=crop&w=1400&q=85" alt="Câmera em set de produção cinematográfica" loading="lazy">
+          <div class="work-info"><small>Filme institucional · Campanha</small><h3>Marcas com presença.</h3><p>Estratégia e narrativa para comunicar valor.</p></div>
+        </article>
+        <article class="work-card reveal">
+          <img src="https://images.unsplash.com/photo-1503095396549-807759245b35?auto=format&fit=crop&w=1100&q=85" alt="Apresentação artística em palco" loading="lazy">
+          <div class="work-info"><small>Eventos · Cultura</small><h3>Momentos que permanecem.</h3><p>Histórias reais, registradas com sensibilidade.</p></div>
+        </article>
+        <article class="work-card reveal">
+          <img src="https://images.unsplash.com/photo-1492684223066-81342ee5ff30?auto=format&fit=crop&w=1100&q=85" alt="Produção de evento com iluminação" loading="lazy">
+          <div class="work-info"><small>Fotografia · Experiências</small><h3>Detalhes com significado.</h3><p>O instante certo também conta uma história.</p></div>
+        </article>
+      </div>
+      <p class="work-hint">* Imagens ilustrativas nesta primeira versão. Substitua pelas fotografias e filmes autorais da produtora antes da publicação definitiva.</p>
+    </div>
+  </section>
+
+  <section id="servicos">
+    <div class="wrap">
+      <div class="section-head reveal">
+        <div><div class="eyebrow">O que fazemos</div><h2 class="serif">Soluções com<br><span class="gold">intenção.</span></h2></div>
+        <p>Da construção de uma marca à cobertura de um momento irrepetível, desenvolvemos a linguagem visual adequada a cada objetivo.</p>
+      </div>
+      <div class="services-grid reveal">
+        <article class="service"><span class="service-num">01 /</span><h3>Filmes institucionais</h3><p>Histórias que apresentam negócios, pessoas e propósitos com clareza e personalidade.</p></article>
+        <article class="service"><span class="service-num">02 /</span><h3>Conteúdo mensal</h3><p>Planejamento e produção contínua para marcas que precisam comunicar com consistência.</p></article>
+        <article class="service"><span class="service-num">03 /</span><h3>Campanhas</h3><p>Conceito, roteiro e produção de peças audiovisuais para lançamentos e posicionamento.</p></article>
+        <article class="service"><span class="service-num">04 /</span><h3>Eventos</h3><p>Fotografia e filmes que preservam a atmosfera, a emoção e os momentos importantes.</p></article>
+        <article class="service"><span class="service-num">05 /</span><h3>Fotografia comercial</h3><p>Imagens pensadas para valorizar produtos, serviços, espaços e identidade.</p></article>
+      </div>
+    </div>
+  </section>
+
+  <section class="process" id="processo">
+    <div class="wrap">
+      <div class="section-head reveal">
+        <div><div class="eyebrow">Nosso processo</div><h2 class="serif">Intenção em cada<br><span class="gold">etapa.</span></h2></div>
+        <p>O resultado começa muito antes de apertar o REC. É o processo que transforma uma demanda em uma entrega coerente.</p>
+      </div>
+      <div class="process-grid">
+        <article class="step reveal"><b>01 — IMERSÃO</b><h3>Entender</h3><p>Conhecemos o negócio, o público, o contexto e o que precisa ser comunicado.</p></article>
+        <article class="step reveal"><b>02 — CONCEPÇÃO</b><h3>Direcionar</h3><p>Definimos conceito, linguagem, roteiro e escolhas visuais para o projeto.</p></article>
+        <article class="step reveal"><b>03 — PRODUÇÃO</b><h3>Construir</h3><p>Transformamos planejamento em imagem, som e experiência com cuidado técnico.</p></article>
+        <article class="step reveal"><b>04 — ENTREGA</b><h3>Fazer permanecer</h3><p>Finalizamos e entregamos materiais pensados para cumprir seu papel de comunicação.</p></article>
+      </div>
+    </div>
+  </section>
+
+  <section class="closing">
+    <div class="wrap reveal">
+      <div class="eyebrow">O próximo projeto começa com uma conversa</div>
+      <h2 class="serif">Sua marca tem uma história.<br><span class="gold">Vamos dar forma a ela?</span></h2>
+      <p>Conte o que você deseja construir. Vamos pensar juntos na melhor maneira de transformar essa ideia em imagem.</p>
+      <div class="actions"><a class="btn primary" href="https://wa.me/5537991761998" target="_blank" rel="noopener">Iniciar uma conversa ↗</a><a class="btn ghost" href="https://www.instagram.com/oitavoolhar_produtora/" target="_blank" rel="noopener">Instagram da produtora ↗</a></div>
+    </div>
+  </section>
+</main>
+
+<footer>
+  <div class="wrap footer-row">
+    <a class="brand" href="#inicio"><span class="brand-mark">8</span><span class="brand-name">OITAVO OLHAR<span>PRODUTORA AUDIOVISUAL</span></span></a>
+    <div class="footer-copy">© <span id="year"></span> Oitavo Olhar Produtora Audiovisual · Itaúna / MG</div>
+    <div class="footer-links"><a href="https://www.instagram.com/oitavoolhar_produtora/" target="_blank" rel="noopener">Instagram</a><a href="https://wa.me/5537991761998" target="_blank" rel="noopener">WhatsApp</a></div>
+  </div>
+</footer>
+<script>
+  const header=document.getElementById('header');
+  window.addEventListener('scroll',()=>header.classList.toggle('scrolled',window.scrollY>30));
+  const menu=document.getElementById('menu'),links=document.getElementById('navlinks');
+  menu.addEventListener('click',()=>links.classList.toggle('open'));
+  links.querySelectorAll('a').forEach(a=>a.addEventListener('click',()=>links.classList.remove('open')));
+  document.getElementById('year').textContent=new Date().getFullYear();
+  const observer=new IntersectionObserver(entries=>entries.forEach(entry=>{if(entry.isIntersecting){entry.target.classList.add('visible');observer.unobserve(entry.target)}}),{threshold:.12});
+  document.querySelectorAll('.reveal').forEach(el=>observer.observe(el));
+</script>
+</body>
+</html>
